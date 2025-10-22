@@ -1,0 +1,5 @@
+Regarding the issue of evaluation in a multi-process environment
+AttributeError: 'MjRenderContextOffscreen' object has no attribute 'con'
+好像是多进程环境问题：在多进程环境下渲染上下文管理出现异常
+解决方法一：
+避免在多进程中共享渲染上下文，每个进程单独初始化
